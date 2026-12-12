@@ -54,7 +54,7 @@ Ingenting i `boat` må endres: `app.py` lytter allerede på alle nettverkskort, 
 | Fil | Hva |
 |---|---|
 | `Makefile` | Installerer, lager nøkler og fyller inn malene under. |
-| `Caddyfile` | Caddy: passord, videresending til `10.88.0.2:8000`, og `offline.html` når båten ikke svarer. |
+| `Caddyfile` | Caddy: passord, videresending til `10.88.0.2:8000`, og `offline.html` når båten ikke svarer. Henter også inn andre nettsider på VPS-en fra `/etc/caddy/sites/`, så de overlever `make password`. |
 | `wg-vps.conf` | WireGuard på VPS-en (`/etc/wireguard/boat.conf`). VPS-en er `10.88.0.1`. |
 | `wg-pi.conf` | Mal for WireGuard på Pi-en, fylles ut av `make pi`. Pi-en er `10.88.0.2`. |
 | `offline.html` | Vises når båten ikke svarer. |

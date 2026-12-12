@@ -19,3 +19,6 @@
 		file_server
 	}
 }
+
+# Other sites on this VPS. They have their own files, so `make password` doesn't remove them.
+import /etc/caddy/sites/*.caddy
